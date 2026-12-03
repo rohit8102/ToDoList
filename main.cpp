@@ -148,14 +148,14 @@ public:
 
         cout << "\n";
         cout << "============================================================\n";
-        cout << "                    TODO LIST APPLICATION                  \n";
+        cout << "\t\t  TODO LIST APPLICATION\n";
         cout << "============================================================\n";
 
         resetColor();
 
         setColor(8);
 
-        cout << "              C++ | File Handling | OOP\n";
+        cout << "\t\tC++ | File Handling | OOP\n";
 
         resetColor();
 
@@ -460,7 +460,7 @@ public:
 
             setColor(11);
 
-            cout << "                    MAIN MENU\n";
+            cout << "\t\t\tMAIN MENU\n";
 
             resetColor();
 
